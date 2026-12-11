@@ -1,4 +1,4 @@
-Hi there! 👋 I'm Lekhasri P
+Hi there!![My GitHub Banner](banner.jpg) 👋 I'm Lekhasri P
 
 🎓 B.Tech Information Technology Student | Aspiring Software Developer
 
